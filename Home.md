@@ -2,8 +2,8 @@
 
 ## Basics
 
-* run "git" to  see list of commands
-* git clone URL
+* run 'git' alone to see a list of commands
+* git clone URL //get the URL from GitHub 
 * git status
 * git add filename.ext
 * git add . --adds everything in directory or can do
