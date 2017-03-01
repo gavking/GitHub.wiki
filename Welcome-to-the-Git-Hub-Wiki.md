@@ -12,6 +12,7 @@ General workflow is:
 * Add the changes
 * Commit the changes
 * Push changes to remote repo
+* [optional] Merge branches
 
 ## Copying (cloning) a remote repo 
 
