@@ -4,8 +4,10 @@ run `git` alone to see a list of commands
 
 General workflow is:  
 * Clone the remote repo to make a local copy
-* This will create a new folder with the repo name so "cd" into it
-* Make some changes
+* Change to new directory
+* [optional] Make a new branch
+* [optional] Switch to new branch 
+* Make edits
 * Add the changes
 * Commit the changes
 * Push changes to remote repo
@@ -29,11 +31,23 @@ General workflow is:
 * `git push`
 * `git pull`
 
-## Switch Branch - note that Master is also a branch
+## Creating Branches - note that Master is also a branch
 
-* git branch branch_name	//creates a branch
-* git checkout branch_name //switch to using branch
-* git checkout master  //switch back to master
+* `git branch branch_name`  //creates a branch
+* `git checkout branch_name`  //switch to using branch
+* `git push --set-upstream origin branch_name` //push new branch to remote repo
+* `git checkout master`  //switch back to master
+* `git branch`  //show all branches and highlights current working branch
+
+## Merge branches
+
+* `git checkout master`  //switch back to master if in a branch
+* `git merge branch_name` //merge the branch with local master
+* `git push`  // push the merge to the remote repo
+
+## View contents of a branch
+
+* `git ls-tree branch_name` //lists contents of branch
 
 ## Add existing project to a Repo
 
