@@ -12,10 +12,10 @@ git commit -m "message_text"
 git push --to push updates to github.com
 git pull --to pull down updates from github.com
 
-## Switch Branch - nb master is also a branch
+## Switch Branch - note that Master is also a branch
 
-git branch branch_name	//create a branch
-git checkout branch_name
+git branch branch_name	//creates a branch
+git checkout branch_name //switch to using branch
 
 ## Add existing project to a Repo
 
