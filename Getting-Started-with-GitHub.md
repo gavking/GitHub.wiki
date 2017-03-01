@@ -11,7 +11,7 @@ General workflow is:
 * Make edits
 * Add the changes
 * Commit the changes
-* Push changes to remote repo
+* Push changes to (remote) repo
 * [optional] Merge branches
 
 ## Copying (cloning) a remote repo 
@@ -43,7 +43,7 @@ General workflow is:
 
 * `git branch branch_name`  //creates a branch
 * `git checkout branch_name`  //switch to using branch
-* Make edits, add them to the commit and commit
+* Make edits, add them to tracking and commit
 * `git push --set-upstream origin branch_name` //push new branch to remote repo
 * `git checkout master`  //switch back to master
 * `git branch`  //show all branches and highlights current working branch
@@ -52,13 +52,17 @@ General workflow is:
 
 * `git checkout master`  //switch back to master if in a branch
 * `git merge branch_name` //merge the branch with local master
-* `git push`  // push the merge to the remote repo
+* `git push`  // push the merge to the (remote) repo
 
 ## View contents of a branch
 
 * `git ls-tree branch_name` //lists contents of branch
 
-## Add existing project to a Repo
+## Push a local repo to GitHub
+
+
+
+## Add existing project to a repo
 
 * Create new repo in github.com
 * Create a folder to hold the repo and cd into it
