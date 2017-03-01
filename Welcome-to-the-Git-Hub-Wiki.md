@@ -1,5 +1,7 @@
 ## Basics
 
+run `git` alone to see a list of commands
+
 General workflow is:  
 * Clone the remote repo to make a local copy
 * This will create a new folder with the repo name so "cd" into it
@@ -7,8 +9,6 @@ General workflow is:
 * Add the changes
 * Commit the changes
 * Push changes to remote repo
-
-* run `git` alone to see a list of commands
 
 ## Copying (cloning) a remote repo 
 
