@@ -1,6 +1,7 @@
 ## Basics
 
-run `git` alone to see a list of commands
+run `git` alone to see a list of commands  
+`git command --help`  //opens the manual for the command
 
 General workflow is:  
 * Clone the remote repo to make a local copy
@@ -27,14 +28,17 @@ General workflow is:
 * `git commit -m "message_text"`  //commit changes and give commit a description
 * `git status`  //shows currently tracked changes that can be committed
 
-## Committing changes to repo
+## Committing changes to a repo
 * `git push`
+
+## Get latest changes to repo
 * `git pull`
 
-## Creating Branches - note that Master is also a branch
+## Creating  and Working in Branches - Master is also a branch!
 
 * `git branch branch_name`  //creates a branch
 * `git checkout branch_name`  //switch to using branch
+* Make edits, add them to the commit and commit
 * `git push --set-upstream origin branch_name` //push new branch to remote repo
 * `git checkout master`  //switch back to master
 * `git branch`  //show all branches and highlights current working branch
