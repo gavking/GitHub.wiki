@@ -1,6 +1,6 @@
 ## Basics
 
-run `git` alone to see a list of commands  
+`git`  //lists Git commands  
 `git command --help`  //opens the manual for the command
 
 General workflow is:  
