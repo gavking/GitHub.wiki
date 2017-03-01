@@ -41,7 +41,7 @@ General workflow is:
 
 ## Creating  and Working in Branches - Master is also a branch!
 
-* `git branch branch_name`  //creates a branch
+* `git branch -b branch_name [base_branch]`  //creates a branch, optionally from a base branch (default is master)
 * `git checkout branch_name`  //switch to using branch
 * Make edits, add them to tracking and commit
 * `git push --set-upstream origin branch_name` //push new branch to remote repo
