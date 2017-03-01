@@ -2,29 +2,29 @@
 
 ## Basics
 
-run "git" to  see list of commands
-git clone URL
-git status
-git add filename.ext
-git add . --adds everything in directory or can do
-git add -A -- which does the same thing
-git commit -m "message_text"
-git push --to push updates to github.com
-git pull --to pull down updates from github.com
+* run "git" to  see list of commands
+* git clone URL
+* git status
+* git add filename.ext
+* git add . --adds everything in directory or can do
+* git add -A -- which does the same thing
+* git commit -m "message_text"
+* git push --to push updates to github.com
+* git pull --to pull down updates from github.com
 
 ## Switch Branch - note that Master is also a branch
 
-git branch branch_name	//creates a branch
-git checkout branch_name //switch to using branch
-git checkout master  //switch back to master
+* git branch branch_name	//creates a branch
+* git checkout branch_name //switch to using branch
+* git checkout master  //switch back to master
 
 ## Add existing project to a Repo
 
-Create new repo in github.com
-Create a folder to hold the repo and cd into it
-git init   //initialize the local directory as a Git repo
-git add -A  //Stages all files in folder for commit, use "git reset HEAD your-file" to unstage a file
-git commit -m "message"  //commits tracked changes and preps them to be pushed to github 
-git remote add origin "Repo URL from github"  //sets the new remote
-git remote -v //verifies the new remote URL
-git push -u origin branch  //pushes changes to github to selected branch
+* Create new repo in github.com
+* Create a folder to hold the repo and cd into it
+* git init   //initialize the local directory as a Git repo
+* git add -A  //Stages all files in folder for commit, use "git reset HEAD your-file" to unstage a file
+* git commit -m "message"  //commits tracked changes and preps them to be pushed to github 
+* git remote add origin "Repo URL from github"  //sets the new remote
+* git remote -v //verifies the new remote URL
+* git push -u origin branch  //pushes changes to github to selected branch
