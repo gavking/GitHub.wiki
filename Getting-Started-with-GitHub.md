@@ -5,7 +5,7 @@
 
 General workflow is:  
 * Clone the remote repo to make a local copy
-* Change to new directory
+* Change to repo directory
 * [optional] Make a new branch
 * [optional] Switch to new branch 
 * Make edits
