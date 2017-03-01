@@ -16,7 +16,7 @@ General workflow is:
 
 ## Copying (cloning) a remote repo 
 
-* `git clone URL`  //get the URL from GitHub
+* `git clone URL`  //get the URL from GitHub repo home page
 
 ## Starting a local repo
 
