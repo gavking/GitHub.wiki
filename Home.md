@@ -16,6 +16,7 @@ git pull --to pull down updates from github.com
 
 git branch branch_name	//creates a branch
 git checkout branch_name //switch to using branch
+git checkout master  //switch back to master
 
 ## Add existing project to a Repo
 
