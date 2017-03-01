@@ -2,7 +2,7 @@
 
 ## Basics
 
-* run 'git' alone to see a list of commands
+* run `git` alone to see a list of commands
 * git clone URL //get the URL from GitHub 
 * git status
 * git add filename.ext
