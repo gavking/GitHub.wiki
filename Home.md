@@ -3,13 +3,13 @@
 ## Basics
 
 * run `git` alone to see a list of commands
-* git clone URL //get the URL from GitHub 
-* git status
-* git add filename.ext
-* git add . --adds everything in directory or can do
-* git add -A -- which does the same thing
-* git commit -m "message_text"
-* git push --to push updates to github.com
+* `git clone URL`  //get the URL from GitHub
+* `git init`  //initialize a new git repo in the current directory 
+* `git status`  //shows currently tracked changes that can be committed
+* `git add filename.ext`  //adds a single file to commit
+* `git add .` or `git add -A` //adds all files in current directory to commit
+* `git commit -m "message_text"`  //commit changes and give commit a description
+* `git push` --to push updates to github.com
 * git pull --to pull down updates from github.com
 
 ## Switch Branch - note that Master is also a branch
