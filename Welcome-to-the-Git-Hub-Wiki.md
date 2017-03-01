@@ -22,17 +22,21 @@ General workflow is:
 
 * `git init`  //initialize a new git repo in the current directory 
 
-## Adding files to a commit and checking status
+## Adding files to be tracked
 
 * `git add filename.ext`  //adds a single file to commit
 * `git add .` or `git add -A` //adds all files in current directory to commit
-* `git commit -m "message_text"`  //commit changes and give commit a description
+
+## Commit tracked changes
+
+* `git commit`  //opens a Vim session to add a long description for the commit
+* `git commit -m "message_text"`  // combines commit changes and giving a simple description
 * `git status`  //shows currently tracked changes that can be committed
 
-## Committing changes to a repo
+## Pushing changes to repo
 * `git push`
 
-## Get latest changes to repo
+## Pull down the latest repo changes
 * `git pull`
 
 ## Creating  and Working in Branches - Master is also a branch!
