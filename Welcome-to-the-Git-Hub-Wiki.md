@@ -1,21 +1,25 @@
-# Welcome to the GitHub wiki!
-
 ## Basics
 
 * run `git` alone to see a list of commands
 
-## Clone a repo locally
+## Copying (cloning) a remote repo 
 
 * `git clone URL`  //get the URL from GitHub
 
+## Starting a local repo
 
 * `git init`  //initialize a new git repo in the current directory 
-* `git status`  //shows currently tracked changes that can be committed
+
+## Adding files to a commit and checking status
+
 * `git add filename.ext`  //adds a single file to commit
 * `git add .` or `git add -A` //adds all files in current directory to commit
 * `git commit -m "message_text"`  //commit changes and give commit a description
-* `git push` --to push updates to github.com
-* git pull --to pull down updates from github.com
+* `git status`  //shows currently tracked changes that can be committed
+
+## Committing changes to repo
+* `git push`
+* `git pull`
 
 ## Switch Branch - note that Master is also a branch
 
