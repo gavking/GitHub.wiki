@@ -58,10 +58,6 @@ General workflow is:
 
 * `git ls-tree branch_name` //lists contents of branch
 
-## Push a local repo to GitHub
-
-
-
 ## Add existing project to a repo
 
 * Create new repo in github.com
