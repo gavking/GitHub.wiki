@@ -3,7 +3,12 @@
 ## Basics
 
 * run `git` alone to see a list of commands
+
+## Clone a repo locally
+
 * `git clone URL`  //get the URL from GitHub
+
+
 * `git init`  //initialize a new git repo in the current directory 
 * `git status`  //shows currently tracked changes that can be committed
 * `git add filename.ext`  //adds a single file to commit
